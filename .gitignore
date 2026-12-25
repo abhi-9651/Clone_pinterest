@@ -4,3 +4,5 @@ node_modules/
 npm-debug.log*
 .DS_Store
 Thumbs.db
+public/images/uploads/*
+!public/images/uploads/.gitkeep

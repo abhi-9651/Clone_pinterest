@@ -42,6 +42,14 @@ body {
   color: #111;
 }
 
+.error {
+  font-weight: 500;
+  color: red;
+  text-transform: capitalize;
+  margin: 7px 0;
+  font-size: 14px;
+}
+
 .detail {
   width: 100%;
   height: 46px;

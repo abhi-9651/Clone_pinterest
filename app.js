@@ -5,6 +5,7 @@ var cookieParser = require('cookie-parser');
 var logger = require('morgan');
 const expressSession = require('express-session');
 const passport = require('passport');
+const flash = require('connect-flash');
 
 var indexRouter = require('./routes/index');
 const userModel = require('./routes/users');
@@ -15,6 +16,7 @@ var app = express();
 app.set('views', path.join(__dirname, 'views'));
 app.set('view engine', 'ejs');
 
+app.use(flash());
 app.use(expressSession({
   secret: 'hey hey hey',
   resave: false,
